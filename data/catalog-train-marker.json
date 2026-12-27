@@ -1,0 +1,12 @@
+{
+  "trained_at": "2026-12-23T08:00:40.244Z",
+  "sources": [
+    "data/data.json",
+    "data/swiggy.csv",
+    "data/zomato_dataset.csv",
+    "data/zomato_dataset_0.csv"
+  ],
+  "rowsScanned": 13664840,
+  "restaurantsImported": 2542,
+  "dishesImported": 56043
+}

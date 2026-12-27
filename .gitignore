@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+.next-dev/
+out/
+coverage/
+.env
+.env.local
+data/pglite/
+*.log
+.DS_Store
+Thumbs.db
+

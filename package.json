@@ -1,0 +1,29 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twiggy Genie — safe AI food ordering system with MCP server, Express/Postgres API, Next.js web app, and deterministic evals.",
+  "workspaces": [
+    "packages/shared",
+    "apps/server",
+    "apps/web",
+    "evals"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace=@twiggy/shared",
+    "build:server": "npm run build --workspace=@twiggy/server",
+    "build:web": "npm run build --workspace=@twiggy/web",
+    "build": "npm run build:shared && npm run build:server && npm run build:web",
+    "dev:server": "npm run dev --workspace=@twiggy/server",
+    "dev:web": "npm run dev --workspace=@twiggy/web",
+    "seed": "npm run seed --workspace=@twiggy/server",
+    "train:swiggy": "npm run train:swiggy --workspace=@twiggy/server",
+    "test": "npm run build:shared && npm run test --workspace=@twiggy/server",
+    "eval": "npm run build:shared && npm run eval --workspace=@twiggy/evals",
+    "typecheck": "npm run build:shared && npm run typecheck --workspace=@twiggy/server && npm run typecheck --workspace=@twiggy/web"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
